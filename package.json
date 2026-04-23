@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "docker-compose": "^1.2.0",
+    "ufw": "^1.0.3",
+    "utf": "^1.0.0"
+  }
+}

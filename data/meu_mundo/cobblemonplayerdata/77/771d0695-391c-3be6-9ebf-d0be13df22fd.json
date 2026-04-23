@@ -1,0 +1,28 @@
+{
+  "uuid": "771d0695-391c-3be6-9ebf-d0be13df22fd",
+  "starterPrompted": true,
+  "starterLocked": false,
+  "starterSelected": true,
+  "starterUUID": "3f631422-dbbd-4d45-9a79-e9ce46024717",
+  "keyItems": [],
+  "battleTheme": "cobblemon:battle.pvp.default",
+  "extraData": {},
+  "advancementData": {
+    "totalCaptureCount": 0,
+    "totalEggsHatched": 0,
+    "totalEvolvedCount": 0,
+    "totalBattleVictoryCount": 5,
+    "totalPvPBattleVictoryCount": 0,
+    "totalPvWBattleVictoryCount": 3,
+    "totalPvNBattleVictoryCount": 2,
+    "totalShinyCaptureCount": 0,
+    "totalTradedCount": 0,
+    "totalTypeCaptureCounts": {},
+    "totalDefeatedCounts": {
+      "cobblemon:wingull": 1,
+      "cobblemon:lechonk": 1,
+      "cobblemon:tandemaus": 1
+    },
+    "aspectsCollected": {}
+  }
+}

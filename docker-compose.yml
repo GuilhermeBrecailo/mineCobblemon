@@ -1,0 +1,38 @@
+version: "3.8"
+
+services:
+  minecraft:
+    image: itzg/minecraft-server:java17
+    container_name: minecraft
+    ports:
+      - "54322:25565"        # Porta Java EditionQA
+      - "24454:24454/udp"
+    environment:
+      EULA: "TRUE"
+      TYPE: "FORGE"
+      VERSION: "1.20.1"         # versão mais estável recente
+      MEMORY: "6G"
+      ENABLE_GEYSER: "true"
+      ENABLE_FLLOODGATE: "true"
+
+      # === Configs do servidor ===
+      ONLINE_MODE: "FALSE"      # necessário pro Floodgate funcionar
+      LEVEL: "meu_mundo"
+
+      # === RCON (opcional) ===
+      ENABLE_RCON: "true"
+      RCON_PASSWORD: "minecraft"
+      RCON_PORT: 25575
+
+      # === Plugins automáticos ===
+      # Ativa o download automático do Geyser e Floodgate
+
+      # (opcional) define idioma e mensagens do servidor
+      LANG: "pt_br"
+
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
+    tty: true
+    stdin_open: true
+    
